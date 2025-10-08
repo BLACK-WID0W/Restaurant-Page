@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+header{
+    width: 100%;
+    z-index: 1;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.nav-btn{
+    color: white;
+    background-color: transparent;
+    border: none;
+    font-family: "Victor Mono", monospace;
+    font-weight: 100;
+    font-style: normal;
+    font-size: 1.8rem;
+    letter-spacing: .4ch;
+    margin: .6em;
+}
+
+.nav-btn:hover{
+    color:slategrey;
+}
+
+#content{
+    background-image: url("./images/interior.jpg");
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
