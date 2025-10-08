@@ -34,7 +34,7 @@ export function loadReserve(){
     
     let submitBtn = document.createElement("button");
     submitBtn.id = "submit-btn";
-    submitBtn.textContent = "Reserve";
+    submitBtn.textContent = "RESERVE";
 
     submitBtn.addEventListener('click', () =>{
         document.querySelector("#name-field").value = "";
